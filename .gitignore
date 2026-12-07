@@ -41,3 +41,30 @@ Thumbs.db
 
 # Logs and local outputs
 *.log
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+kaggle.json
+application_default_credentials.json
+credentials.json
+*service-account*.json
+*.pem
+*.key
+
+# Large source and processed data
+/data/raw/
+/data/processed/
+
+# Keep aggregated analytics files for Streamlit deployment
+!data/
+!data/analytics/
+!data/analytics/*.csv

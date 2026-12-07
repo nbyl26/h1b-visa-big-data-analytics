@@ -1,0 +1,23 @@
+# Core data processing
+pandas
+numpy
+pyarrow
+
+# Kaggle dataset acquisition
+kaggle
+
+# Google Cloud / BigQuery
+google-cloud-bigquery
+google-cloud-storage
+db-dtypes
+pandas-gbq
+
+# Notebooks and visualization
+jupyterlab
+ipykernel
+matplotlib
+seaborn
+plotly
+
+# Configuration and utilities
+python-dotenv

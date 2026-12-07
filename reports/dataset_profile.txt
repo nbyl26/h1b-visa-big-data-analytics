@@ -1,0 +1,63 @@
+H-1B VISA DATASET PROFILE
+==================================================
+File         : data\raw\h1b_visa\h1b_kaggle.csv
+File size    : 492,258,374 bytes
+Total rows   : 3,002,458
+Total columns: 11
+
+COLUMN DATA TYPES
+--------------------------------------------------
+Unnamed: 0: int64
+CASE_STATUS: str
+EMPLOYER_NAME: str
+SOC_NAME: str
+JOB_TITLE: str
+FULL_TIME_POSITION: str
+PREVAILING_WAGE: float64
+YEAR: int64
+WORKSITE: str
+lon: float64
+lat: float64
+
+MISSING VALUES
+--------------------------------------------------
+Unnamed: 0: 0 (0.00%)
+CASE_STATUS: 13 (0.00%)
+EMPLOYER_NAME: 59 (0.00%)
+SOC_NAME: 17,734 (0.59%)
+JOB_TITLE: 43 (0.00%)
+FULL_TIME_POSITION: 15 (0.00%)
+PREVAILING_WAGE: 85 (0.00%)
+YEAR: 13 (0.00%)
+WORKSITE: 0 (0.00%)
+lon: 107,242 (3.57%)
+lat: 107,242 (3.57%)
+
+CASE_STATUS DISTRIBUTION
+--------------------------------------------------
+CERTIFIED: 2,615,623
+CERTIFIED-WITHDRAWN: 202,659
+DENIED: 94,346
+WITHDRAWN: 89,799
+PENDING QUALITY AND COMPLIANCE REVIEW - UNASSIGNED: 15
+<NULL>: 13
+REJECTED: 2
+INVALIDATED: 1
+
+YEAR DISTRIBUTION
+--------------------------------------------------
+2016: 647,803
+2015: 618,727
+2014: 519,427
+2013: 442,114
+2012: 415,607
+2011: 356,322
+2011.0: 2,445
+<NULL>: 13
+
+SAMPLE DATA (3 ROWS)
+--------------------------------------------------
+ Unnamed: 0         CASE_STATUS             EMPLOYER_NAME                      SOC_NAME                    JOB_TITLE FULL_TIME_POSITION  PREVAILING_WAGE  YEAR                WORKSITE        lon       lat
+          1 CERTIFIED-WITHDRAWN    UNIVERSITY OF MICHIGAN BIOCHEMISTS AND BIOPHYSICISTS POSTDOCTORAL RESEARCH FELLOW                  N          36067.0  2016     ANN ARBOR, MICHIGAN -83.743038 42.280826
+          2 CERTIFIED-WITHDRAWN    GOODMAN NETWORKS, INC.              CHIEF EXECUTIVES      CHIEF OPERATING OFFICER                  Y         242674.0  2016            PLANO, TEXAS -96.698886 33.019843
+          3 CERTIFIED-WITHDRAWN PORTS AMERICA GROUP, INC.              CHIEF EXECUTIVES        CHIEF PROCESS OFFICER                  Y         193066.0  2016 JERSEY CITY, NEW JERSEY -74.077642 40.728158
